@@ -23,7 +23,7 @@ Chaque notebook s'ouvre directement dans Google Colab : aucune installation n'es
 - **Chapitres 5 et 6** : le jeu de données MNIST est téléchargé automatiquement.
 - **Chapitres 7 et 8** : enregistrez vos propres voyelles (A, I, U) dans le dossier `Data_Voyelles` de votre Google Drive. Sans ce dossier, les notebooks utilisent les enregistrements d'exemple du dossier `data/Data_Voyelles` de ce dépôt.
 - **Chapitre 9** : le corpus LJSpeech est téléchargé automatiquement (environ 2,6 Go).
-- **Chapitre 10** : placez vos propres enregistrements de voix dans le dossier `VoixTest` de votre Google Drive (un sous-dossier par personne).
+- **Chapitre 10** : placez vos propres enregistrements de voix dans le dossier `VoixTest` de votre Google Drive (un sous-dossier par personne). Sans ce dossier, le notebook utilise les quatre voix d'exemple du dossier `data/VoixTest` de ce dépôt : la voix de l'auteur (clonée) et trois voix de synthèse, toutes générées avec ElevenLabs.
 
 ## Conseil
 
