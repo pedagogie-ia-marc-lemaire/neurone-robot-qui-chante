@@ -23,8 +23,10 @@ Chaque notebook s'ouvre directement dans Google Colab : aucune installation n'es
 - **Chapitres 5 et 6** : le jeu de données MNIST est téléchargé automatiquement.
 - **Chapitres 7 et 8** : enregistrez vos propres voyelles (A, I, U) dans le dossier `Data_Voyelles` de votre Google Drive. Sans ce dossier, les notebooks utilisent les enregistrements d'exemple du dossier `data/Data_Voyelles` de ce dépôt.
 - **Chapitre 9** : le corpus LJSpeech est téléchargé automatiquement (environ 2,6 Go).
-- **Chapitre 10** : placez vos propres enregistrements de voix dans le dossier `VoixTest` de votre Google Drive (un sous-dossier par personne). Sans ce dossier, le notebook utilise les quatre voix d'exemple du dossier `data/VoixTest` de ce dépôt : la voix de l'auteur (clonée) et trois voix de synthèse, toutes générées avec ElevenLabs.
+- **Chapitre 10** : placez vos propres enregistrements de voix dans le dossier `VoixTest` de votre Google Drive (un sous-dossier par personne). Sans ce dossier, le notebook utilise les quatre voix d'exemple du dossier `data/VoixTest` de ce dépôt : la voix de l'auteur (clonée) et trois voix de synthèse, toutes générées avec ElevenLabs. Le fichier `data/Test_identite/test_voix.mp3` sert au test d'identification de la voix (un texte différent, lu par l'auteur).
 
-## Conseil
+## Conseils
 
-Exécutez les cellules dans l'ordre, de haut en bas. Pour les chapitres 8 et 9, l'entraînement est nettement plus rapide avec un GPU : menu *Exécution > Modifier le type d'exécution > GPU*.
+- **Message d'avertissement** : à la première exécution, Colab affiche « Avertissement : Ce notebook n'a pas été créé par Google. ». C'est normal pour tout notebook ouvert depuis GitHub. Le code est celui imprimé dans le livre : cliquez sur « Exécuter malgré tout ».
+- **Ordre d'exécution** : exécutez les cellules dans l'ordre, de haut en bas.
+- **GPU** : les notebooks `CH08_01`, `CH08_02` et `CH09_01` sont préréglés pour utiliser un GPU (la version gratuite de Colab suffit). Si besoin : menu *Exécution > Modifier le type d'exécution > GPU T4*.
